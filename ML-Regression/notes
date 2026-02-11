@@ -1,0 +1,11 @@
+y=a0 + a1X + E
+
+types of linear regression :
+    simple linear regression:
+        one dependent and one independent variable
+    multiple linear regression:
+        one dependent and more than one independent variable
+
+Y_predict = B0 + B1*X1 + B2*X2 + ....... + Bn*Xn
+
+                       
